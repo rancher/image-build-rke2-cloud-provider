@@ -1,5 +1,5 @@
 module github.com/rancher/image-build-rke2-cloud-provider
 
-go 1.26.11
+go 1.26.12
 
 replace github.com/k3s-io/kine => ./third_party/kine
