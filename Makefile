@@ -17,7 +17,7 @@ K3S_MINOR ?=
 
 ifeq ($(TAG),)
 ifeq ($(K3S_MINOR),)
-K3S_MINOR := 1.34
+K3S_MINOR := 1.35
 endif
 TAG := $(word 1,$(shell bash ./scripts/source.sh "$(K3S_MINOR)"))$(BUILD_META)
 endif
