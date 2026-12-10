@@ -1,8 +1,2 @@
 # These are project-specific dependency overrides for Go modules. It runs after the full go.mod/go.sum has been generated 
 # from the k3s commit used for the build.
-# k3s pins these modules with a same-module `replace` below the global policy target, and
-# the base-image go-mod-replacer skips modules that already have a replace, so raise them here.
-# golang.org/x/crypto: CVE-2026-56855, CVE-2026-78662 (HIGH)
--replace golang.org/x/crypto=golang.org/x/crypto@v0.56.0
-# golang.org/x/net: global policy target
--replace golang.org/x/net=golang.org/x/net@v0.62.0
